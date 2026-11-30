@@ -34,8 +34,8 @@
       }
     ]
   },
-  "solverHash": "29f213cd2c9cacacb084f575e2f20125d4ccf00bd1cfe960d644d1254cd3fc8c",
-  "simulationSeconds": 52.168,
+  "solverHash": "12144c4e545b0d00c798a9ee5956204d5081ae3d06be1e9599865de41ac7085d",
+  "simulationSeconds": 55.297,
   "reencodedFromVerifiedCache": false,
   "storagePrecision": {
     "powerVoltageVolts": 0.001,
@@ -48,11 +48,11 @@
   "overviewRows": 4516,
   "tracePoints": 103511,
   "uncompressedBytes": 19927065,
-  "gzipBytes": 3488167,
-  "assetBytes": 4662196,
+  "gzipBytes": 3488106,
+  "assetBytes": 4662112,
   "maxFloatStorageError": 0.000499999802745954,
-  "finalVoltage": 23.61388980097788,
-  "finalCurrent": 16.999998736238265,
+  "finalVoltage": 23.613891556409207,
+  "finalCurrent": 16.99960866558002,
   "outputMinimumAfter080": 4.870002821667518e-24,
   "outputMaximumAfter080": 25.120479321118523
 }

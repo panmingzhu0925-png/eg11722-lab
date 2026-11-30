@@ -1,0 +1,59 @@
+{
+  "reproduction": {
+    "duration": 1.55,
+    "stepsPerCycle": 64,
+    "state": "计算失败",
+    "error": "t=1.550000000s: 非线性电路未收敛，请检查连接或参数",
+    "lastProgress": 1.545
+  },
+  "fix": {
+    "endTolerance": 1e-12,
+    "physicalParametersChanged": false,
+    "exactEndTimestamp": true
+  },
+  "browserFullWorker": {
+    "state": "计算完成",
+    "duration": 1.55,
+    "steps": 473834,
+    "percent": 100
+  },
+  "boundaryRegression": {
+    "durations": [
+      0.0031,
+      0.003100000000000222,
+      0.01
+    ],
+    "oldSmallestObservedDt": 4.336808689942018e-19,
+    "fixedSmallestObservedDt": 6.999999999958428e-8
+  },
+  "packagedWorkerChecks": [
+    {
+      "edition": "v2",
+      "offline": false,
+      "realWorker": true,
+      "completed": true,
+      "errorDetailVisible": true
+    },
+    {
+      "edition": "v2",
+      "offline": true,
+      "realWorker": true,
+      "completed": true,
+      "errorDetailVisible": true
+    },
+    {
+      "edition": "customer",
+      "offline": false,
+      "realWorker": true,
+      "completed": true,
+      "errorDetailVisible": true
+    },
+    {
+      "edition": "customer",
+      "offline": true,
+      "realWorker": true,
+      "completed": true,
+      "errorDetailVisible": true
+    }
+  ]
+}
