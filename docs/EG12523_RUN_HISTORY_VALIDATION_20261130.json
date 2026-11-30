@@ -1,0 +1,52 @@
+[
+  {
+    "edition": "v2",
+    "model": "EG12523",
+    "restored": true,
+    "noAutoSolve": true,
+    "draftPreserved": true,
+    "failedAndStoppedPreserved": true
+  },
+  {
+    "edition": "v2",
+    "model": "EG12523-flyback",
+    "restored": true,
+    "noAutoSolve": true,
+    "draftPreserved": true,
+    "failedAndStoppedPreserved": true
+  },
+  {
+    "edition": "customer",
+    "model": "EG12523",
+    "restored": true,
+    "noAutoSolve": true,
+    "draftPreserved": true,
+    "failedAndStoppedPreserved": true
+  },
+  {
+    "edition": "customer",
+    "model": "EG12523-flyback",
+    "restored": true,
+    "noAutoSolve": true,
+    "draftPreserved": true,
+    "failedAndStoppedPreserved": true
+  },
+  {
+    "model": "EG12523",
+    "largeRecord": {
+      "points": 103511,
+      "type": "Float64Array",
+      "exact": true,
+      "vo": 23.614
+    }
+  },
+  {
+    "model": "EG12523-flyback",
+    "largeRecord": {
+      "points": 90214,
+      "type": "Float32Array",
+      "exact": true,
+      "vo": 23.53522
+    }
+  }
+]
