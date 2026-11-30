@@ -21,3 +21,6 @@
  .layout>article>.stats .stat em{display:none}
  .panel.scope,.schematic-panel,#loopPanel1163{scroll-margin-top:110px}
 }
+
+/* Pin terminals stay clickable; junctions and winding polarity dots remain visible. */
+#editor circle.pin:not([r="5"]),#editor circle[data-pin]:not([r="5"]){opacity:0;pointer-events:all}
