@@ -171,7 +171,8 @@
         "capKind": "electrolytic",
         "labelPosition": "auto",
         "labelLayout": "stack",
-        "refdes": "C3"
+        "refdes": "C3",
+        "esr": 0.018
       },
       {
         "id": "LOAD",
@@ -237,7 +238,8 @@
         "y": 910,
         "labelPosition": "auto",
         "labelLayout": "stack",
-        "refdes": "U1"
+        "refdes": "U1",
+        "startCurrent": 0.000018
       },
       {
         "id": "R29",
@@ -388,7 +390,8 @@
         "capKind": "electrolytic",
         "labelPosition": "auto",
         "labelLayout": "stack",
-        "refdes": "C4"
+        "refdes": "C4",
+        "esr": 0.018
       },
       {
         "id": "C9",
@@ -400,7 +403,8 @@
         "capKind": "electrolytic",
         "labelPosition": "auto",
         "labelLayout": "stack",
-        "refdes": "C5"
+        "refdes": "C5",
+        "esr": 0.018
       },
       {
         "id": "C10",
@@ -412,12 +416,13 @@
         "capKind": "electrolytic",
         "labelPosition": "auto",
         "labelLayout": "stack",
-        "refdes": "C6"
+        "refdes": "C6",
+        "esr": 0.018
       },
       {
         "id": "R14",
         "type": "R",
-        "value": 150000,
+        "value": 300000,
         "x": -10,
         "y": 740,
         "vertical": true,
@@ -438,7 +443,7 @@
       {
         "id": "R16",
         "type": "R",
-        "value": 150000,
+        "value": 300000,
         "x": -10,
         "y": 640,
         "vertical": true,
@@ -3084,29 +3089,32 @@
       "points": [
         {
           "t": 0,
-          "current": 2
-        },
-        {
-          "t": 0.8,
-          "current": 2
-        },
-        {
-          "t": 0.801,
           "current": 17
         },
         {
-          "t": 0.83,
+          "t": 1.52,
           "current": 17
         },
         {
-          "t": 0.831,
+          "t": 1.521,
           "current": 2
         },
         {
-          "t": 0.85,
+          "t": 1.53,
           "current": 2
+        },
+        {
+          "t": 1.531,
+          "current": 17
+        },
+        {
+          "t": 1.55,
+          "current": 17
         }
       ]
-    }
+    },
+    "electricalDefaultsRevision": "18ua-18mohm-20261128",
+    "startupResistanceRevision": "600k-20261128",
+    "loadProfileRevision": "17-2-17-1550ms-20261128"
   }
 }

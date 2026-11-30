@@ -1,0 +1,378 @@
+[
+  {
+    "edition": "v2",
+    "name": "EG12523",
+    "offline": false,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "primary": 16,
+    "prefix": "eg12523-v2"
+  },
+  {
+    "edition": "v2",
+    "name": "EG12523",
+    "offline": true,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "primary": 16,
+    "prefix": "eg12523-v2"
+  },
+  {
+    "edition": "v2",
+    "name": "EG12523-flyback",
+    "offline": false,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "topology": "two-switch-flyback",
+    "primary": 19,
+    "prefix": "eg12523-flyback-v2"
+  },
+  {
+    "edition": "v2",
+    "name": "EG12523-flyback",
+    "offline": true,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "topology": "two-switch-flyback",
+    "primary": 19,
+    "prefix": "eg12523-flyback-v2"
+  },
+  {
+    "edition": "customer",
+    "name": "EG12523",
+    "offline": false,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "primary": 16,
+    "prefix": "eg12523-customer"
+  },
+  {
+    "edition": "customer",
+    "name": "EG12523",
+    "offline": true,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "primary": 16,
+    "prefix": "eg12523-customer"
+  },
+  {
+    "edition": "customer",
+    "name": "EG12523-flyback",
+    "offline": false,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "topology": "two-switch-flyback",
+    "primary": 19,
+    "prefix": "eg12523-flyback-customer"
+  },
+  {
+    "edition": "customer",
+    "name": "EG12523-flyback",
+    "offline": true,
+    "r": [
+      300000,
+      300000
+    ],
+    "current": 0.000018,
+    "caps": [
+      0.018,
+      0.018,
+      0.018,
+      0.018
+    ],
+    "points": [
+      {
+        "t": 0,
+        "current": 17
+      },
+      {
+        "t": 1.52,
+        "current": 17
+      },
+      {
+        "t": 1.521,
+        "current": 2
+      },
+      {
+        "t": 1.53,
+        "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
+      }
+    ],
+    "topology": "two-switch-flyback",
+    "primary": 19,
+    "prefix": "eg12523-flyback-customer"
+  },
+  {
+    "edition": "v2",
+    "offline": false,
+    "navigation": true
+  },
+  {
+    "edition": "v2",
+    "offline": true,
+    "navigation": true
+  },
+  {
+    "edition": "customer",
+    "offline": false,
+    "navigation": true
+  },
+  {
+    "edition": "customer",
+    "offline": true,
+    "navigation": true
+  }
+]

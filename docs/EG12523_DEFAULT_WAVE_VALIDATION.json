@@ -1,6 +1,6 @@
 {
   "options": {
-    "duration": 0.85,
+    "duration": 1.55,
     "stepsPerCycle": 64,
     "lineHz": 50,
     "optoOpen": false
@@ -10,33 +10,33 @@
     "points": [
       {
         "t": 0,
-        "current": 2
-      },
-      {
-        "t": 0.8,
-        "current": 2
-      },
-      {
-        "t": 0.801,
         "current": 17
       },
       {
-        "t": 0.83,
+        "t": 1.52,
         "current": 17
       },
       {
-        "t": 0.831,
+        "t": 1.521,
         "current": 2
       },
       {
-        "t": 0.85,
+        "t": 1.53,
         "current": 2
+      },
+      {
+        "t": 1.531,
+        "current": 17
+      },
+      {
+        "t": 1.55,
+        "current": 17
       }
     ]
   },
-  "solverHash": "92ab779161f3afaeb54ab98e771c26a96d039e5373e1272dc8e3aa5f99153cf2",
-  "simulationSeconds": 61.268,
-  "reencodedFromVerifiedCache": true,
+  "solverHash": "29f213cd2c9cacacb084f575e2f20125d4ccf00bd1cfe960d644d1254cd3fc8c",
+  "simulationSeconds": 52.168,
+  "reencodedFromVerifiedCache": false,
   "storagePrecision": {
     "powerVoltageVolts": 0.001,
     "driveControlVolts": 0.0001,
@@ -45,14 +45,14 @@
     "supplyCurrentAmps": 1e-7,
     "time": "Float64 unchanged"
   },
-  "overviewRows": 4929,
-  "tracePoints": 147293,
-  "uncompressedBytes": 27363748,
-  "gzipBytes": 4347264,
-  "assetBytes": 5807571,
-  "maxFloatStorageError": 0.00050000000004502,
-  "finalVoltage": 23.587200000000003,
-  "finalCurrent": 2,
-  "outputMinimumAfter080": 23.354300000000002,
-  "outputMaximumAfter080": 23.835700000000003
+  "overviewRows": 4516,
+  "tracePoints": 103511,
+  "uncompressedBytes": 19927065,
+  "gzipBytes": 3488167,
+  "assetBytes": 4662196,
+  "maxFloatStorageError": 0.000499999802745954,
+  "finalVoltage": 23.61388980097788,
+  "finalCurrent": 16.999998736238265,
+  "outputMinimumAfter080": 4.870002821667518e-24,
+  "outputMaximumAfter080": 25.120479321118523
 }

@@ -447,7 +447,7 @@ function installScopeChannelMenu() {
       const state = forwardWaveSettings();
       if (!state.open.includes(key)) state.open.push(key);
       state.selected = [...pfcActive];
-      try { localStorage.setItem('eg12523-wave-compact-v1', JSON.stringify(state)); } catch {}
+      try { localStorage.setItem(globalThis.eg12523WaveStorageKey||'eg12523-wave-compact-v1', JSON.stringify(state)); } catch {}
       update();
     } else {
       const unit = channelUnit(id);
