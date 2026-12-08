@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "ampMode": "legacy",
+      "inputRiseMs": 0,
+      "erroAt1ms_V": 2.076789651718905,
+      "erro3V_ms": 4.876666666666665,
+      "peakErro_V": 3.501763464156906,
+      "plateau_ms": 0,
+      "firstLO_ms": 4.706329952968837,
+      "firstHO_ms": 4.792256944444441,
+      "finalV": 25.1913279694439
+    },
+    {
+      "ampMode": "legacy",
+      "inputRiseMs": 1,
+      "erroAt1ms_V": 1.979757137340905,
+      "erro3V_ms": 1.5033333333333336,
+      "peakErro_V": 4.3,
+      "plateau_ms": 4.118888888888871,
+      "firstLO_ms": 5.317441064079961,
+      "firstHO_ms": 5.403368055555566,
+      "finalV": 25.191331020379916
+    },
+    {
+      "ampMode": "limited",
+      "inputRiseMs": 0,
+      "erroAt1ms_V": 0.8243277854012536,
+      "erro3V_ms": null,
+      "peakErro_V": 2.1459134554249166,
+      "plateau_ms": 0,
+      "firstLO_ms": null,
+      "firstHO_ms": null,
+      "finalV": 25.350538395271222
+    },
+    {
+      "ampMode": "limited",
+      "inputRiseMs": 1,
+      "erroAt1ms_V": 2.3013811171814442,
+      "erro3V_ms": 1.4300000000000002,
+      "peakErro_V": 4.3,
+      "plateau_ms": 6.380000000000033,
+      "firstLO_ms": 5.317441064079961,
+      "firstHO_ms": 5.403368055555566,
+      "finalV": 25.191332560730384
+    }
+  ],
+  "convergence": [
+    {
+      "steps": 96,
+      "finalV": 25.191332560730384,
+      "erro": 2.3209807404016383
+    },
+    {
+      "steps": 384,
+      "finalV": 25.191329545685306,
+      "erro": 2.32178811400846
+    }
+  ],
+  "currentLimit_uA": 20,
+  "hardwareCalibrated": false,
+  "limitation": "1ms VIN rise, 4.3V rail and instantaneous internal amplifier response are trial assumptions. A qualitative startup plateau is not quantitative hardware calibration. CP frequency mismatch remains."
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "location": "http://127.0.0.1:31865/v2/EG1164.html",
+    "target": 25.2,
+    "ind": 47,
+    "rs": 3,
+    "card": "25.190 V",
+    "signals": 19,
+    "frequency": 66666.66666666168,
+    "unsettled": false,
+    "assumption": "3",
+    "startup": {
+      "loTime": 0.008415906202581707,
+      "hoTime": 0.008506406250000018,
+      "emptyBeforeLo": true
+    },
+    "passed": [
+      "auto run",
+      "default model converges",
+      "LO and bootstrap before first HO",
+      "original/recommended compensation switching",
+      "defaults",
+      "signal left/right toggle",
+      "A/B cursors",
+      "wheel zoom",
+      "startup/steady view",
+      "MOS property edit",
+      "stop retains result"
+    ],
+    "errors": []
+  },
+  {
+    "location": "http://127.0.0.1:31865/customer/EG1164.html",
+    "target": 25.2,
+    "ind": 47,
+    "rs": 3,
+    "card": "25.190 V",
+    "signals": 19,
+    "frequency": 66666.66666666168,
+    "unsettled": false,
+    "assumption": "3",
+    "startup": {
+      "loTime": 0.008415906202581707,
+      "hoTime": 0.008506406250000018,
+      "emptyBeforeLo": true
+    },
+    "passed": [
+      "auto run",
+      "default model converges",
+      "LO and bootstrap before first HO",
+      "original/recommended compensation switching",
+      "defaults",
+      "signal left/right toggle",
+      "A/B cursors",
+      "wheel zoom",
+      "startup/steady view",
+      "MOS property edit",
+      "stop retains result"
+    ],
+    "errors": []
+  },
+  {
+    "location": "file:///D:/Codex/%E5%B7%A5%E5%85%B7/eg1164-publish-20261208/v2/EG1164-offline.html",
+    "target": 25.2,
+    "ind": 47,
+    "rs": 3,
+    "card": "25.190 V",
+    "signals": 19,
+    "frequency": 66666.66666666168,
+    "unsettled": false,
+    "assumption": "3",
+    "startup": {
+      "loTime": 0.008415906202581707,
+      "hoTime": 0.008506406250000018,
+      "emptyBeforeLo": true
+    },
+    "passed": [
+      "auto run",
+      "default model converges",
+      "LO and bootstrap before first HO",
+      "original/recommended compensation switching",
+      "defaults",
+      "signal left/right toggle",
+      "A/B cursors",
+      "wheel zoom",
+      "startup/steady view",
+      "MOS property edit",
+      "stop retains result"
+    ],
+    "errors": []
+  },
+  {
+    "location": "file:///D:/Codex/%E5%B7%A5%E5%85%B7/eg1164-publish-20261208/customer/EG1164-offline.html",
+    "target": 25.2,
+    "ind": 47,
+    "rs": 3,
+    "card": "25.190 V",
+    "signals": 19,
+    "frequency": 66666.66666666168,
+    "unsettled": false,
+    "assumption": "3",
+    "startup": {
+      "loTime": 0.008415906202581707,
+      "hoTime": 0.008506406250000018,
+      "emptyBeforeLo": true
+    },
+    "passed": [
+      "auto run",
+      "default model converges",
+      "LO and bootstrap before first HO",
+      "original/recommended compensation switching",
+      "defaults",
+      "signal left/right toggle",
+      "A/B cursors",
+      "wheel zoom",
+      "startup/steady view",
+      "MOS property edit",
+      "stop retains result"
+    ],
+    "errors": []
+  }
+]
