@@ -1,5 +1,5 @@
 // SI units internally. Gate traces use the actual integration switch states.
-const EG1164_MODEL={cpLow:1.35,cpHigh:3.75,ssUa:3,reference:3.2,controlRail:4.3,ampUa:20,ampGainDb:75,ampMode:'legacy',inputRiseMs:0,ampGbw:3370.5265611263876,ampZero:100,ampPole2:4607.101011871625,dead:200e-9,runCurrent:.008,bodyDrop:.7,bootDrop:.35,bootResistance:2,gateThreshold:3,gateChargeVoltage:10};
+const EG1164_MODEL={cpLow:1.35,cpHigh:3.75,ssUa:3,reference:3.2,controlRail:4.3,ampUa:20,ampGainDb:75,ampMode:'legacy',inputRiseMs:1,ampGbw:3370.5265611263876,ampZero:100,ampPole2:4607.101011871625,dead:200e-9,runCurrent:.008,bodyDrop:.7,bootDrop:.35,bootResistance:2,gateThreshold:3,gateChargeVoltage:10};
 function eg1164Initial(){return {t:0,i:0,vc:0,vcc:0,boot:0,ss:0,en:false,run:false,amp:null,erro:0,fb:0,lowSideEstablished:false,cycles:0}}
 function eg1164CP(phase,m=EG1164_MODEL){let k=1/21;return phase<k?m.cpHigh-(m.cpHigh-m.cpLow)*phase/k:m.cpLow+(m.cpHigh-m.cpLow)*(phase-k)/(1-k)}
 // SS and ERRO enter the same PWM comparator: the lower voltage wins.

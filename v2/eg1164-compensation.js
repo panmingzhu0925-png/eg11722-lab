@@ -50,7 +50,7 @@ function eg1164MeasuredStart(){
  const key=CHIP_STORAGE_PREFIX+'-before-measured-start-20261201';
  localStorage.setItem(key,JSON.stringify(circuit));
  eg1164SetCompensation('original');vin[0].value=15;load[0].value=0;ss[0].value=.01;cp[0].value=.00022;
- circuit.ssDefaultRevision=1;document.getElementById('duration1164').value=.03;
+ document.getElementById('sd1164').value=0;circuit.ssDefaultRevision=1;document.getElementById('duration1164').value=.03;
  EG1164_MODEL.ampMode='limited';EG1164_MODEL.inputRiseMs=1;
  circuit.startupTrial1164={ampMode:'limited',inputRiseMs:1};
  document.getElementById('assumption1164_inputRiseMs').value=1;
@@ -58,8 +58,11 @@ function eg1164MeasuredStart(){
  editorChanged();run1164();
 }
 function installEG1164Compensation(){
- const box=document.createElement('section');box.className='sub';box.innerHTML='<label class="row">补偿对照<select id="compensation1164" style="max-width:145px"><option value="recommended">模型补偿</option><option value="original">方案原图</option><option value="custom" disabled>自定义</option></select></label><p id="compensationInfo1164" style="font-size:12px;color:#627a8e;line-height:1.7"></p><label class="row">运放响应<select id="ampResponse1164" style="max-width:145px"><option value="legacy">旧环路拟合</option><option value="limited">限流运放试验</option></select></label><button id="measuredStart1164">载入实测启动工况</button><p style="font-size:12px;color:#627a8e;line-height:1.7">15V／空载，SS 10nF，原图补偿，限流运放试验；CP暂取220pF。VIN上升时间暂设1ms（假设，可在模型参数修改，0为理想阶跃）。20µA保持，尚未实测标定。</p>';
- document.getElementById('sd1164').closest('.row').before(box);
+ const box=document.createElement('section');box.className='sub';box.innerHTML='<label class="row">补偿对照<select id="compensation1164" style="max-width:145px"><option value="recommended">模型补偿</option><option value="original">方案原图</option><option value="custom" disabled>自定义</option></select></label><p id="compensationInfo1164" style="font-size:12px;color:#627a8e;line-height:1.7"></p><label class="row">运放响应<select id="ampResponse1164" style="max-width:145px"><option value="legacy">旧环路拟合</option><option value="limited">限流运放试验</option></select></label><button id="measuredStart1164">载入实测启动工况</button><p style="font-size:12px;color:#627a8e;line-height:1.7">15V／空载，SS 10nF，原图补偿，限流运放试验；CP暂取220pF。VIN上升时间暂设1ms（估算，填0可对照理想阶跃）。20µA保持，尚未实测标定。</p>';
+ const sd=document.getElementById('sd1164').closest('.row');
+ const rise=document.getElementById('assumption1164_inputRiseMs').closest('label');
+ sd.before(rise,box);
+ rise.title='从零线性升至设定电压，默认 1 ms 为估算值，0 表示理想阶跃';
  // Migrate only the untouched original compensation. Custom circuits/values,
  // and an explicit choice to compare the original, remain exactly as saved.
  try{const reference=syncTypical({compensation:'original'}),keys=['type','value','capKind','mosKind','model','rds','qg','dcr','isat','vbe'];
